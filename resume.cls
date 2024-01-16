@@ -83,6 +83,10 @@
   \vspace{0.7ex}
 }
 
+\newcommand{\yourphoto}[1]{
+  \hfill \smash{\includegraphics[width={#1}\paperwidth]{picture.jpg}}
+}
+
 \newcommand{\role}[2]{
   {\par \textit{#1} ~ #2 \par}
   \vspace{0.5ex}
