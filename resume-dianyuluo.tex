@@ -7,6 +7,7 @@
 %\usepackage{zh_CN-Adobefonts_internal} % Simplified Chinese Support using system fonts
 \usepackage{linespacing_fix} % disable extra space before next section
 \usepackage{graphicx}
+\usepackage{tikzpagenodes}
 \usepackage{multicol}
 \usepackage{cite}
 
@@ -21,7 +22,12 @@
   技能： & c++ 后端系统开发， 客户端开发 \\
   % GitHub： & @dian-yu-luo \\
 \end{tabular}
-\yourphoto{0.15}
+% \includegraphics[width=0.3\linewidth]{picture.jpg}
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.north east)}]
+  \node[anchor=north east,xshift=-1.7cm,yshift=-1cm]{\includegraphics[width=2.3cm]{picture.jpg}};
+\end{tikzpicture}
+
+
 
 
 \section{\faGraduationCap\ 教育背景}
