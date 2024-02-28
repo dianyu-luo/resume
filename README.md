@@ -4,15 +4,7 @@
 
 ## 项目说明
 
-一个优雅的 \LaTeX\ 简历模板, 使用 \XeLaTeX\ 编译, 因为受不了古老的`res`和不太适合作为一页纸简历的`moderncv`, 遂自己动手写了这个模板， 受以下项目启发：
-
-- [zachscrivena/simple-resume-cv](https://github.com/zachscrivena/simple-resume-cv)
-- [res](https://www.ctan.org/pkg/res)
-- [JianXu's CV](http://www.jianxu.net/en/files/JianXu_CV.pdf)
-- [paciorek's CV/Resume template](http://www.stat.berkeley.edu/~paciorek/computingTips/Latex_template_creating_CV_.html)
-- [How to write a LaTeX class file and design your own CV (Part 1) - ShareLaTeX](https://www.sharelatex.com/blog/2011/03/27/how-to-write-a-latex-class-file-and-design-your-own-cv.html)
-
-*注：由于使用到 `fontspec` 包，编译器需选择 XeLaTeX。*
+个人项目简历
 
 ## 特性
 
@@ -21,14 +13,18 @@
 - 完美的中文支持，使用 Adobefonts
 - 支持 FontAwesome 4.3.0 (目前还不支持使用别名)
 
-### 效果输出
-
-![resume-zh_CN.png](./resume.preview.png)
 
 ## 使用方法
 
-1. OverLeaf 在线编译
-2. 使用较新的 \LaTeX\ 发行版在本地计算机编译
+1. 执行本地命令
+
+``` sh
+./tectonic resume-dianyuluo.tex
+```
+
+2. OverLeaf 在线编译
+
+## 字体环境安装
 
 如果确定只需要中文简历的话单独克隆 `master` 分支即可, 需要注意的是该分支包含 Adobe 的宋楷黑仿四套中文字体，压缩包约为37MB。[下载地址](https://github.com/hijiangtao/resume/releases)
 
